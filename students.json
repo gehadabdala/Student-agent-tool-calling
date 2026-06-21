@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "name": "Ali",
+        "gpa": 3.5
+    },
+    {
+        "id": 2,
+        "name": "Mona",
+        "gpa": 3.9
+    },
+    {
+        "id": 3,
+        "name": "Omar",
+        "gpa": 3.2
+    },
+    {
+        "id": 4,
+        "name": "Sara",
+        "gpa": 3.8
+    },
+    {
+        "id": 5,
+        "name": "Yousef",
+        "gpa": 3.6
+    },
+    {
+        "id": 6,
+        "name": "Lina",
+        "gpa": 3.7
+    },
+    {
+        "id": 7,
+        "name": "Hassan",
+        "gpa": 3.4
+    },
+    {
+        "id": 8,
+        "name": "Nour",
+        "gpa": 3.9
+    },
+    {
+        "id": 9,
+        "name": "Khaled",
+        "gpa": 3.3
+    },
+    {
+        "id": 10,
+        "name": "Rana",
+        "gpa": 3.8
+    },
+    {
+        "id": 11,
+        "name": "Sara",
+        "gpa": 3.8
+    }
+]
